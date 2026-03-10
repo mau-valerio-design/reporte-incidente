@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Diagnostikare - Reporte de Accidente</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              merriweather: ['Merriweather', 'serif'],
+              nunito: ['"Nunito Sans"', 'sans-serif'],
+            },
+            colors: {
+              bosque: { DEFAULT: '#14453D', 70: '#2D6B5E', 50: '#4A8A7E', 30: '#8BB9AF', 10: '#D0E5E0' },
+              'verde-salud': { DEFAULT: '#00875A', 70: '#33A37B', 50: '#66BF9C', 30: '#99DBBD', 10: '#CCF0DE' },
+              nube: { DEFAULT: '#E8ECF0', 50: '#F3F5F7' },
+              hueso: { DEFAULT: '#F5EDE3', 50: '#FAF6F1' },
+              'azul-neon': { DEFAULT: '#5B5FC7', 10: '#EDEDF8' },
+              'verde-digital': '#34D399',
+              mandarina: { DEFAULT: '#E8613C', 70: '#ED8A6E', 10: '#FCEEE9' },
+              lila: { DEFAULT: '#A78BFA', 10: '#F0EBFE' },
+              dk: { black: '#1A1A1A', 'dark-grey': '#4A4A4A', 'medium-grey': '#8A8A8A', 'light-grey': '#C4C4C4', 'back-grey': '#EDEDED' },
+            },
+          },
+        },
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
